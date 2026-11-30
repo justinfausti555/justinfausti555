@@ -1,16 +1,23 @@
-## Hi there 👋
+# justinfausti555 — Programação e Hacking Ético
 
-<!--
-**justinfausti555/justinfausti555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou `justinfausti555`, programador interessado em **Python**, **segurança cibernética** e **hacking ético**. Neste perfil compartilho estudos, exercícios e projetos de programação e segurança defensiva.
 
-Here are some ideas to get you started:
+## Sobre
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Programação com **Python**.
+
+Desenvolvimento web com **Flask** e bancos de dados **SQLite**.
+
+Segurança cibernética, hacking ético e práticas defensivas.
+
+## Projetos em destaque
+
+**Cyber Lab** — laboratório educacional local de segurança web, desenvolvido com Python, Flask e SQLite. Demonstra autenticação e proteções como hash de senhas, consultas parametrizadas, CSRF e validação de entrada.
+
+**Exercícios de Python** — programas e práticas para aprender lógica de programação e recursos da linguagem.
+
+## Tecnologias
+
+`Python` · `Flask` · `SQLite` · `HTML` · `Segurança cibernética`
+
+Encontre meus projetos e estudos no GitHub: [github.com/justinfausti555](https://github.com/justinfausti555)
